@@ -69,18 +69,3 @@
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 
 ---
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saimsheikh&show_icons=true&theme=default&hide_border=true&count_private=true&cache_seconds=86400" alt="Saim's GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saimsheikh&layout=compact&hide_border=true&count_private=true&cache_seconds=86400" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=saimsheikh&hide_border=true&theme=default" alt="GitHub streak"/>
-</p>
-
----
-
-<p align="center"><i>Open to conversations about AI product engineering roles — feel free to reach out.</i></p>
