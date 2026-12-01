@@ -19,7 +19,6 @@
 - ⚡ 5 years of production engineering — systems running at **500+ concurrent users, 99.9% uptime**
 - 🧠 Focused on **real-time architecture** (WebRTC / LiveKit), **AI/ML infrastructure**, and **MCP-based tooling**
 - 🚀 **NVIDIA Inception** member
-- 📍 Based in Frankfurt, Germany — open to relocation
 - 🎯 Transitioning from full-stack engineering into **AI product engineering**
 
 ---
